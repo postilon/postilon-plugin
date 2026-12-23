@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "postilon",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Send, receive and follow email with Postilon: the Postilon MCP server, and skills for building with its API and for giving an agent its own inbox.",
   "author": {
     "name": "Postilon",

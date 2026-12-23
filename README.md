@@ -33,6 +33,14 @@ The repository follows the [Agent Plugins](https://agent-plugins.org) standard, 
 npx skills add postilon/postilon-plugin
 ```
 
+## What it connects to
+
+- `https://mcp.postilon.com`: the MCP server. What your agent sends, reads or changes with its tools goes through it to your Postilon workspace.
+- `https://api.postilon.com`: Postilon's API. The skills send nothing by themselves; the code your agent writes and runs with them calls it with your own API key, from the environment variable `POSTILON_API_KEY`.
+- `https://postilon.com`: the documentation the skills point to.
+
+Postilon stores the emails and contacts you send it. [How long it keeps them](https://postilon.com/legal/privacy) depends on your plan.
+
 ## Start safely
 
 Choose **Test** when you connect: emails are accepted and reported like real ones, but nothing is delivered. In **Live**, your agent can email anyone from your verified domain, so read what it is about to send.

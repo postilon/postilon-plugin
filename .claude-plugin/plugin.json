@@ -1,6 +1,6 @@
 {
   "name": "postilon",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Send, receive and follow email with Postilon: the Postilon MCP server, and skills for building with its API and for giving an agent its own inbox.",
   "author": {
     "name": "Postilon",
@@ -23,5 +23,6 @@
       "url": "https://mcp.postilon.com/mcp"
     }
   },
-  "privacyPolicyUrl": "https://postilon.com/legal/privacy"
+  "privacyPolicyUrl": "https://postilon.com/legal/privacy",
+  "supportUrl": "https://postilon.com/docs/support"
 }

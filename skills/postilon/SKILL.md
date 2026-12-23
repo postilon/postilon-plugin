@@ -20,12 +20,12 @@ Postilon sends email from the user's own domain and reports what happens to it. 
 
 Use the SDK of the project's language. In any other language, call the API directly.
 
-| Language | Install |
+| Language | Package |
 | --- | --- |
-| Node.js 18+ | `npm install @postilon/node` |
-| Python 3.9+ | `pip install postilon` |
-| Go | `go get github.com/postilon/postilon-go` |
-| PHP | `composer require postilon/postilon-php` |
+| Node.js 18+ | `@postilon/node` on npm |
+| Python 3.9+ | `postilon` on PyPI |
+| Go | the module `github.com/postilon/postilon-go` |
+| PHP | `postilon/postilon-php` on Packagist |
 
 ```js
 import { Postilon } from "@postilon/node";
@@ -63,12 +63,14 @@ email = postilon.emails.send(
 )
 ```
 
-```bash
-curl https://api.postilon.com/v1/emails \
-  -H "Authorization: Bearer $POSTILON_API_KEY" \
-  -H "Content-Type: application/json" \
-  -H "Idempotency-Key: receipt-order-123" \
-  -d '{"from": "Acme <hello@acme.com>", "to": "jane@example.com", "subject": "Your receipt for order 123", "html": "<p>Thanks for your order.</p>", "text": "Thanks for your order."}'
+```http
+POST /v1/emails HTTP/1.1
+Host: api.postilon.com
+Authorization: Bearer YOUR_API_KEY
+Content-Type: application/json
+Idempotency-Key: receipt-order-123
+
+{"from": "Acme <hello@acme.com>", "to": "jane@example.com", "subject": "Your receipt for order 123", "html": "<p>Thanks for your order.</p>", "text": "Thanks for your order."}
 ```
 
 `202 Accepted` means queued, not delivered. Follow the email with webhooks, or read its status with `GET /v1/emails/{id}`.
@@ -129,7 +131,7 @@ Read the page you need as Markdown before using something not shown here; do not
 - Domains and DNS: https://postilon.com/docs/domains.md
 - Webhook events and payloads: https://postilon.com/docs/webhooks.md
 - Receiving email: https://postilon.com/docs/inbound.md
-- Inboxes with threads and drafts: https://postilon.com/docs/inboxes.md; for an agent that reads and answers email, the skill at https://postilon.com/.well-known/agent-skills/postilon-agent-inbox/SKILL.md
+- Inboxes with threads and drafts: https://postilon.com/docs/inboxes.md; for an agent that reads and answers email, the `postilon-agent-inbox` skill
 - SMTP relay: https://postilon.com/docs/smtp.md
 - Every error and limit: https://postilon.com/docs/errors.md
 - Marketing email: https://postilon.com/docs/broadcasts.md, https://postilon.com/docs/automations.md
