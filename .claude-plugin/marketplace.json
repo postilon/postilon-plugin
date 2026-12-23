@@ -1,0 +1,15 @@
+{
+  "name": "postilon",
+  "description": "The Postilon plugin for Claude Code",
+  "owner": {
+    "name": "Postilon",
+    "url": "https://postilon.com"
+  },
+  "plugins": [
+    {
+      "name": "postilon",
+      "source": "./",
+      "description": "Send, receive and follow email with Postilon: the Postilon MCP server, and skills for building with its API and for giving an agent its own inbox."
+    }
+  ]
+}

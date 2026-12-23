@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "postilon",
+  "version": "1.0.0",
+  "description": "Send, receive and follow email with Postilon: the Postilon MCP server, and skills for building with its API and for giving an agent its own inbox.",
+  "author": {
+    "name": "Postilon",
+    "url": "https://postilon.com"
+  },
+  "homepage": "https://postilon.com/docs/mcp",
+  "repository": "https://github.com/postilon/postilon-plugin",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "email-api",
+    "transactional-email",
+    "inbound-email",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Postilon",
+        "shortDescription": "Send, receive and follow email",
+        "longDescription": "Send, receive and follow email with Postilon: the Postilon MCP server, and skills for building with its API and for giving an agent its own inbox.",
+        "developerName": "Postilon",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://postilon.com",
+        "privacyPolicyURL": "https://postilon.com/legal/privacy",
+        "termsOfServiceURL": "https://postilon.com/legal/terms",
+        "defaultPrompt": [
+          "Add a receipt email to this app with Postilon.",
+          "Did any email bounce in the last 7 days?"
+        ],
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
